@@ -24,7 +24,7 @@ from ultralytics import YOLO  # noqa: E402
 
 MODEL_REPO = os.getenv("MODEL_REPO", "YOUR_HF_USERNAME/ppe-yolo11n")
 MODEL_FILE = os.getenv("MODEL_FILE", "best.pt")
-LOCAL_WEIGHTS = Path(__file__).parent / "weights" / "best.pt"
+LOCAL_WEIGHTS = Path(__file__).parent / "best.pt"
 
 st.set_page_config(page_title="PPE Detection · YOLO11n", page_icon="🦺", layout="wide")
 
